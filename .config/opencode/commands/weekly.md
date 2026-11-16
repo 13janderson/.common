@@ -19,6 +19,9 @@ have answered. Additional context from me: $ARGUMENTS
   current Monday as **this week's note**.
 - Each weekly note is split into two top level sections: (1) reflections from last week and (2) 
   any thoughts accrued throughout this week as we go and what the goal(s) for this week are.
+- The thoughts section contains links to daily notes throughout the week. Not
+  all of these daily notes might actually exist but for the ones that do, these
+  notes should be taken as thoughts too and read and digested properly.
 - Goal(s) are drafted at the start of the week and might have additional notes
   around them with are accumulated during that week.
 - If the exact previous-Monday file does not exist, use the most recent weekly
